@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vision Class Group</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f7faf9;
+    color:#222;
+}
+
+header{
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:60px;
+}
+
+.logo h2{
+    color:#0d3b66;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#222;
+    font-weight:600;
+}
+
+.hero{
+    padding:70px 20px;
+    text-align:center;
+    background:linear-gradient(to right,#0d3b66,#1f9d55);
+    color:white;
+}
+
+.hero img{
+    width:220px;
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px auto;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    background:#f4b400;
+    color:#222;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+.section-title{
+    text-align:center;
+    color:#0d3b66;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#1f9d55;
+    margin-bottom:15px;
+}
+
+.join{
+    text-align:center;
+    background:#0d3b66;
+    color:white;
+    border-radius:20px;
+}
+
+.join form{
+    max-width:500px;
+    margin:auto;
+}
+
+input,textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    background:#f4b400;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+footer{
+    background:#08304f;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+<img src="logo.png" alt="Vision Class Group Logo">
+<h2>Vision Class Group</h2>
+</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#benefits">Benefits</a></li>
+<li><a href="#join">Join</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<img src="logo.png" alt="Vision Logo">
+
+<h1>Save Together. Grow Together.</h1>
+
+<p>
+Vision Class Group is a youth-led savings and investment community dedicated
+to empowering members through financial discipline, investment opportunities,
+and our long-term vision of becoming a successful SACCO.
+</p>
+
+<a href="#join" class="btn">Become a Member</a>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<p style="text-align:center;font-size:18px;max-width:850px;margin:auto;">
+Vision Class Group brings together ambitious young people who believe in
+saving consistently, investing wisely, and creating a financially secure future
+through teamwork and accountability.
+</p>
+
+</section>
+
+<section id="benefits">
+
+<h2 class="section-title">Why Join Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💰 Save Money</h3>
+<p>Develop a strong savings culture through regular contributions.</p>
+</div>
+
+<div class="card">
+<h3>📈 Invest Together</h3>
+<p>Grow wealth by investing collectively in profitable ventures.</p>
+</div>
+
+<div class="card">
+<h3>🎓 Financial Literacy</h3>
+<p>Learn budgeting, investing, entrepreneurship and wealth creation.</p>
+</div>
+
+<div class="card">
+<h3>🏦 Future SACCO</h3>
+<p>Join us on our journey towards establishing a registered SACCO.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="join" id="join">
+
+<h2 class="section-title" style="color:white;">Join Vision Class Group</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="5" placeholder="Why would you like to join?"></textarea>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Phone</h3>
+<p>+254 XXX XXX XXX</p>
+</div>
+
+<div class="card">
+<h3>Email</h3>
+<p>info@visionclassgroup.org</p>
+</div>
+
+<div class="card">
+<h3>Location</h3>
+<p>Kenya</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Vision Class Group<br>
+Save Together • Plan Together • Invest for Tomorrow
+</p>
+
+</footer>
+
+</body>
+</html>
